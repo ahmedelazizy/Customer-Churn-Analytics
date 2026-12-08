@@ -6,7 +6,7 @@
 
 The project analyzes customer demographics, subscription details, usage behavior, payment methods, and customer service interactions to discover churn patterns and identify high-risk customer segments.
 
-The complete workflow combines **Python, SQL Server, and Power BI** to transform raw customer data into meaningful insights and actionable business recommendations.
+The complete workflow combines **Python and Power BI** to transform raw customer data into meaningful insights and actionable business recommendations.
 
 ## Project Objectives
 
@@ -19,21 +19,19 @@ The complete workflow combines **Python, SQL Server, and Power BI** to transform
 
 ## Project Workflow
 
-**Raw Data → Data Cleaning → Data Analysis → Visualization → Business Insights**
+**Raw Data → Data Cleaning → Data Modelling → Visualization → Business Insights**
 
-* **Python:** Data cleaning, preprocessing, and preparation.
-* **SQL Server:** Data exploration, querying, and analytical analysis.
-* **Power BI:** Interactive dashboards, KPIs, and data visualization.
+* **Python:** Data cleaning, preprocessing, and exploratory data analysis in the notebook.
+* **Power BI:** The Fact and Dim data model, interactive dashboards, DAX measures, KPIs, and data visualization.
 
 ## Work Plan
 
-The project runs in five phases, each owned by one team member and ending in an output the next phase builds on.
+The project runs in four phases in pipeline order, each ending in an output the next phase builds on.
 
 * **Phase 1: Data cleaning and preprocessing (Python).** Owner: Ahmed Ibrahim Ahmed Mohamed. Output: the nine Olist tables cleaned and saved in `Data/Clean_Data/`, with the full cleaning and exploratory pass kept in `olist_cleaning_and_eda.ipynb`.
-* **Phase 2: Data exploration (SQL Server).** Owner: Mohamed Ahmed Ragab Mohamed. Output: the cleaned tables loaded into SQL Server and profiled table by table - row counts, keys, missing values and value ranges - so every later query runs on data that is already understood.
-* **Phase 3: Data analysis (SQL Server).** Owner: Ahmed Ibrahim Saeed. Output: the SQL analysis behind the project's metrics, covering repeat purchase, revenue and order value, delivery performance, review scores and product categories.
-* **Phase 4: Dashboard and visualization (Power BI).** Owner: Abdelrahman Wahed EL Sayed Mohamed. Output: `Dashboard.pbix`, the interactive dashboard that carries the project's KPIs and the visuals for orders, revenue, delivery and reviews.
-* **Phase 5: Documentation and business analysis.** Owner: Mahmoud Elsayed Abdelfatah Ibrahim. Output: this README and the written business analysis that turns the dashboard findings into recommendations.
+* **Phase 2: Data modelling.** Owner: Abdelrahman Wahed EL Sayed Mohamed. Output: the data model the dashboard runs on, the Fact and Dim tables built from the cleaned data, including FactOrders and DimDate.
+* **Phase 3: Dashboard build, DAX measures and analysis (Power BI).** Owners: Ahmed Ibrahim Saeed, Mohamed Ahmed Ragab Mohamed and Mahmoud Elsayed Abdelfatah Ibrahim. Output: `Dashboard.pbix`, the interactive dashboard built on that model, with its DAX measures, the analysis behind the project's KPIs and the visuals for orders, revenue, delivery and reviews.
+* **Phase 4: Documentation.** Owners: Ahmed Ibrahim Saeed, Mohamed Ahmed Ragab Mohamed and Mahmoud Elsayed Abdelfatah Ibrahim. Output: this README and the written business analysis that turns the dashboard findings into recommendations.
 
 ## KPI
 
@@ -58,11 +56,11 @@ The metrics the dashboard reports and what each one tells the business. All figu
 
 ## Team Responsibilities
 
-* **Ahmed Ibrahim Ahmed Mohamed:** Data Cleaning & Preprocessing using Python
-* **Ahmed Ibrahim Saeed:** Data Analysis using SQL Server
-* **Mahmoud Elsayed Abdelfatah Ibrahim:** Project Documentation & Business Analysis
-* **Mohamed Ahmed Ragab Mohamed:** SQL Analysis & Data Exploration
-* **Abdelrahman Wahed EL Sayed Mohamed:** Power BI Dashboard & Data Visualization
+* **Ahmed Ibrahim Ahmed Mohamed:** Data Collection, Data Cleaning & Preprocessing using Python
+* **Ahmed Ibrahim Saeed:** Dashboard Build, DAX Measures & Analysis
+* **Mahmoud Elsayed Abdelfatah Ibrahim:** Dashboard Build, DAX Measures & Analysis
+* **Mohamed Ahmed Ragab Mohamed:** Dashboard Build, DAX Measures & Analysis
+* **Abdelrahman Wahed EL Sayed Mohamed:** Data Modelling
 
 ## Instructor
 
@@ -73,10 +71,7 @@ The metrics the dashboard reports and what each one tells the business. All figu
 * Python
 * Pandas
 * NumPy
-* SQL Server
 * Power BI
-* Data Visualization
-* Exploratory Data Analysis
 
 ## Google Drive
 
